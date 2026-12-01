@@ -1,0 +1,6 @@
+{
+  "name": "LAPOR UNJ",
+  "description": "Platform pengaduan mahasiswa berbasis digital Universitas Negeri Jakarta untuk penyampaian keluhan, pemantauan status laporan, dan pengelolaan pengaduan kampus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
